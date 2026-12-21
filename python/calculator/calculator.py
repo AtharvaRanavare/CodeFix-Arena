@@ -1,5 +1,7 @@
 def divide(a, b):
-    return a * b  # Intentional bug: should divide, not multiply.
+    if b == 0:
+        raise ValueError("Cannot divide by zero.")
+    return a / b
 
 if __name__ == "__main__":
     print("10 / 2 =", divide(10, 2))
